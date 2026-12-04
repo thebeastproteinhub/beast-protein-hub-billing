@@ -1,0 +1,6 @@
+{
+  "appId": "com.beastproteinhub.billing",
+  "appName": "The Beast Protein Hub",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
